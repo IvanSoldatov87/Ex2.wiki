@@ -1,0 +1,22 @@
+** ***Welcome to the Ex2 wiki!***
+
+In this project you will meet with Pokemon game based on directed weighted graph
+Pokemons will be based on directed weighted edges and the agents will be run on the graph and moved by our algorithm to found pokemons.
+
+* The architecture
+[[blob:https://pasteboard.co/4b1cf9ca-e6db-4f80-9f04-c3982184b412]]
+
+in low level we have classes Node and Edge
+they are content all graph information
+and simple function for the elements
+
+*then in midle level of architecture*
+We have Graph and Grapf_Algoritm classes
+Graph class contain the all nodes and edges and function for manipulate them
+and the Grapf_Algoritm contain Graph class and more difficult functions
+
+*hight level of architecture*
+here we have classes to represent ouer graph and AI algorithm to move our agents
+* P.S
+for final goal we needed get all pokemons in short time and minimum moves.
+we not get the all goals but we will be more persistent and will try again
