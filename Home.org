@@ -4,7 +4,7 @@ In this project you will meet with Pokemon game based on directed weighted graph
 Pokemons will be based on directed weighted edges and the agents will be run on the graph and moved by our algorithm to found pokemons.
 
 * The architecture
-[[blob:https://pasteboard.co/4b1cf9ca-e6db-4f80-9f04-c3982184b412]]
+[[https://pasteboard.co/JFQqjLX.png]]
 
 in low level we have classes Node and Edge
 they are content all graph information
